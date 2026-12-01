@@ -1,75 +1,128 @@
-<!-- ────────────────────────────────────────────── -->
-<!--          PERFIL MARTINSXZ — FEITO À MÃO        -->
-<!-- ────────────────────────────────────────────── -->
+<!-- HEADER -->
+<div align="center">
 
-<h1 align="center">
-  <span style="color:#ff8800">MARTINS</span><span style="color:#fff">XZ</span>
-</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:303030&height=180&section=header&text=MARTINS%20XZ&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=BACK-END%20DEVELOPER%20IN%20PROGRESS&descSize=14&descAlignY=65&animation=fadeIn" />
 
-<h3 align="center" style="color:#cccccc; letter-spacing: 3px;">
-  BACK-END DEVELOPER IN PROGRESS
-</h3>
+<br/>
 
-<p align="center">
-  <span style="color:#ff9900;">🔒 CYBERSECURITY</span> &nbsp;|&nbsp;
-  <span style="color:#44aaff;">🛡️ BLUE TEAM</span> &nbsp;|&nbsp;
-  <span style="color:#33cc33;">🐍 PYTHON</span>
-</p>
+### BUILD. LEARN. EVOLVE.
 
----
+**Software Development | Cybersecurity | Python**
 
-<p align="center">
-  <i style="color:#ff8800; font-size: 16px;">BUILD. LEARN. EVOLVE.</i>
-</p>
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/caramelobott-jpg)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://caramelobott-jpg.github.io/Portfolio-pessoal/)
+
+</div>
 
 ---
 
-### 👨‍💻 Sobre Mim
+<!-- ABOUT -->
+## 01. ABOUT ME
 
-> Sou o Martins, daqui de **Vitória - ES**, construindo meu caminho em tecnologia.
-> 
-> Comecei com lógica de programação e já mergulhei em Python, segurança digital e desenvolvimento de sistemas. Meu foco é crescer sempre — não importa a área, o importante é **não parar**.
+I'm Martins, a developer in progress building my journey in technology.
 
-- 📍 Vitória, Espírito Santo — Brasil
-- 🎯 Objetivo: Dominar Back-End e Cibersegurança
-- 🔴 Red Team explorador | 🔵 Blue Team em formação
-- 💡 *"Cada linha de código é um passo a mais."*
+My interests include software development, Python programming and information security. I'm continuously improving my technical foundations through practical projects and independent studies.
 
----
-
-### ⚡ TECNOLOGIAS
-
-| Área | Ferramentas & Linguagens |
-|---|---|
-| 🐍 Código | **Python** · HTML5 · CSS3 |
-| 🔐 Segurança | Cibersegurança · Red Team · Blue Team |
-| ⚙️ Ferramentas | Git · GitHub · VS Code |
-| 🧠 Estudos | Lógica de Programação · Algoritmos |
+- **Main direction:** Back-End Development
+- **Cybersecurity:** Blue Team and Red Team
+- **Programming:** Python
+- **Learning philosophy:** Build, practice and evolve.
 
 ---
 
-### 📂 PROJETOS EM DESTAQUE
+<!-- TECHNOLOGIES -->
+## 02. TECHNOLOGIES & TOOLS
 
-| Nome | O que faz |
-|---|---|
-| 📁 **Portfólio Pessoal** | Minha página com todos os projetos — <a href="https://github.com/caramelobott-jpg/Portfolio-pessoal" target="_blank">Ver Projeto</a> |
-| 🔐 **Gerador de Senhas** | Gera senhas fortes e aleatórias com Python — <a href="https://github.com/caramelobott-jpg/Gerador-de-senhas" target="_blank">Ver Projeto</a> |
-| 🎯 **Jogo de Adivinhação** | Sorteio de número + dicas — jogo em Python — <a href="https://github.com/caramelobott-jpg/Jogo-de-Adivinha-o" target="_blank">Ver Projeto</a> |
+<div align="center">
+
+### DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=python,html,css" />
+
+### TOOLS & ENVIRONMENTS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+</div>
 
 ---
 
-### 🔗 ME ENCONTRE
+<!-- CYBERSECURITY -->
+## 03. CYBERSECURITY
 
-- 🌐 Página: <a href="https://caramelobott-jpg.github.io/Portfolio-pessoal" target="_blank">caramelobott-jpg.github.io/Portfolio-pessoal</a>
-- 💻 GitHub: **@caramelobott-jpg**
-- 📧 Email: caramelobott@gmail.com
+<div align="center">
+
+| AREA | INTERESTS |
+|:---:|:---|
+| BLUE TEAM | Defensive security and network fundamentals |
+| RED TEAM | Understanding offensive security concepts |
+| NETWORKING | Protocols, traffic and infrastructure |
+| SYSTEMS | Linux and operating system fundamentals |
+
+</div>
 
 ---
 
-<p align="center">
-  <span style="color:#ff8800;">◆</span> &nbsp;
-  <b>MARTINSXZ</b> &nbsp;
-  <span style="color:#ff8800;">◆</span>
-  <br>
-  <small style="color:#888;">Back-End • Cybersecurity • Python</small>
-</p>
+<!-- PROJECTS -->
+## 04. FEATURED PROJECTS
+
+### Python Development
+
+**[Gerador de Senhas](https://github.com/caramelobott-jpg/Gerador-de-senhas)**
+
+Password generator developed with Python, using random character selection and configurable password length.
+
+`Python` `Random` `Functions`
+
+**[Jogo de Adivinhação](https://github.com/caramelobott-jpg/Jogo-de-Adivinha-o)**
+
+A number guessing game featuring random number generation, conditional logic and repetition structures.
+
+`Python` `Random` `Loops`
+
+### Web Development
+
+**[Portfólio Pessoal](https://github.com/caramelobott-jpg/Portfolio-pessoal)**
+
+Personal portfolio developed to present projects and my development journey.
+
+`HTML` `CSS`
+
+---
+
+<!-- CURRENT FOCUS -->
+## 05. CURRENT FOCUS
+
+- Improving Python programming skills.
+- Studying Back-End development.
+- Learning Git and GitHub workflows.
+- Understanding networking protocols.
+- Building Linux fundamentals.
+- Exploring Blue Team and cybersecurity.
+
+---
+
+<!-- GITHUB STATS -->
+## 06. GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=caramelobott-jpg&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caramelobott-jpg&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=999999" />
+
+</div>
+
+---
+
+<div align="center">
+
+### BUILDING KNOWLEDGE. DEVELOPING SOLUTIONS.
+
+**MARTINS XZ · 2026**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303030,100:111111&height=70&section=footer" />
+
+</div>
