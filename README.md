@@ -1,15 +1,15 @@
 <!-- =========================================================
      MARTINS XZ | GITHUB PROFILE
-     Visual identity: Midnight / Ice Blue
+     Visual identity: IKO Robot / Midnight / Ice Blue
 ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D18,45:101D32,100:1C3A5B&height=230&section=header&text=MARTINS%20XZ&fontSize=58&fontColor=F4F8FF&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20%20%7C%20%20CYBERSECURITY&descSize=14&descColor=9FC5F5&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="./assets/iko-robot-banner.svg" alt="Iko robot — Build. Learn. Evolve." />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=9FC5F5&center=true&vCenter=true&width=620&lines=Python+Developer+in+Progress;Exploring+Back-End+Development;Learning+Cybersecurity+Fundamentals;Build.+Learn.+Evolve." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=55D8F0&center=true&vCenter=true&width=620&lines=Python+Developer+in+Progress;Exploring+Back-End+Development;Learning+Cybersecurity+Fundamentals;Build.+Learn.+Evolve." alt="Typing introduction" />
 
 <br/><br/>
 
@@ -200,11 +200,11 @@ A selection of projects and practical experiments from my learning journey.
 
 # ACTIVITY & STATISTICS
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=caramelobott-jpg&show_icons=true&hide_border=true&bg_color=00000000&title_color=9FC5F5&text_color=AAB8CC&icon_color=9FC5F5&include_all_commits=true" alt="GitHub statistics"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=caramelobott-jpg&show_icons=true&hide_border=true&bg_color=00000000&title_color=55D8F0&text_color=AAB8CC&icon_color=55D8F0&include_all_commits=true" alt="GitHub statistics"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caramelobott-jpg&layout=compact&hide_border=true&bg_color=00000000&title_color=9FC5F5&text_color=AAB8CC" alt="Most used languages"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caramelobott-jpg&layout=compact&hide_border=true&bg_color=00000000&title_color=55D8F0&text_color=AAB8CC" alt="Most used languages"/>
 
 </div>
 
@@ -226,6 +226,6 @@ I believe consistent learning, experimentation and practical experience are esse
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1C3A5B,100:080D18&height=90&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:102E43,100:050A12&height=90&section=footer" />
 
 </div>
