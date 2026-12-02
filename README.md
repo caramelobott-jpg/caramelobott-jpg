@@ -71,7 +71,7 @@ I'm currently strengthening my foundations in **Python, Back-End development, Li
 
 **Programming & Web**
 
-<img src="https://skillicons.dev/icons?i=python,c,java,html,css&theme=dark" alt="Python, C, Java, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=python,,html,css&theme=dark" alt="Python,  HTML and CSS"/>
 
 **Development Environment**
 
